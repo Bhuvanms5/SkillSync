@@ -1,0 +1,41 @@
+.resources-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.resources-title {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.resources-list {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.resource-link {
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: 0.65rem 0.8rem;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02));
+  display: block;
+  transition: var(--transition);
+}
+
+.resource-link:hover {
+  transform: translateY(-1px);
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.resource-title {
+  color: #00e5ff;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.resource-meta {
+  color: var(--color-text-muted);
+  font-size: 0.92rem;
+  margin-top: 0.15rem;
+}
