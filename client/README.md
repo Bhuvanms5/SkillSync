@@ -1,3 +1,10 @@
+# SkillSync 🚀
+
+SkillSync is a comprehensive skillset analyzer software that maps resume and GitHub skills to real-world job opportunities and recommends learning modules to improve them further.
+
+Built with API integration for resume parsing, GitHub skill enrichment, and job recommendations, the platform helps users understand their strengths and identify areas for growth.
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
